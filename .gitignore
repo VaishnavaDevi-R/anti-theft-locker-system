@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE files
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+
+# Coverage
+coverage/
+
+# Local configuration
+*.local
+
+# Wokwi
+.wokwi/
+
+# Arduino temporary/build files
+*.hex
+*.elf
+*.bin
+*.eep
